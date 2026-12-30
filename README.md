@@ -22,7 +22,5 @@ Full-stack developer focused on backend systems, AI tooling, and cross-platform 
 
 ### 📊 GitHub Stats
 
-<p align="left">
-  <img height="180" src="https://你的域名.vercel.app/api?username=AkaChou&show_icons=true&theme=github_dark&count_private=true&hide_border=false" />
-  <img height="180" src="https://你的域名.vercel.app/api/top-langs/?username=AkaChou&layout=compact&theme=github_dark&card_width=350&hide=jupyter%20notebook&hide_border=false" />
-</p>
+
+![Top Langs](https://github-readme-stats-phi-opal-28.vercel.app/api/top-langs/?username=AkaChou&layout=compact&theme=github_dark)
