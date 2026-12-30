@@ -23,4 +23,5 @@ Full-stack developer focused on backend systems, AI tooling, and cross-platform 
 ### 📊 GitHub Stats
 
 
-![Top Langs](https://github-readme-stats-phi-opal-28.vercel.app/api/top-langs/?username=AkaChou&layout=compact&theme=github_dark)
+[![Top Langs](https://github-readme-stats-phi-opal-28.vercel.app/api/top-langs/?username=AkaChou&layout=compact&theme=github_dark)
+](https://github-readme-stats-phi-opal-28.vercel.app/api?username=AkaChou&show_icons=true&theme=github_dark)
