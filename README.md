@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+![Top Langs](https://github-readme-stats-phi-opal-28.vercel.app/api/top-langs/?username=AkaChou&layout=compact&theme=github_dark)
